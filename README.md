@@ -12,7 +12,7 @@ games/index.html                   games catalogue
 games/kannys-game-room/index.html  Kanny's Game Room
 games/cosmic-escape/index.html     Cosmic Escape (coming soon)
 privacy/CosmicEscape.html          public privacy policy URL (do not move)
-privacy/KannysGameRoom.html        shell only: policy text still to be added
+privacy/KannysGameRoom.html        public privacy policy URL (do not move)
 404.html                           served by the host for unknown URLs
 assets/css/                        studio.css (shared) + one stylesheet per page type / game
 assets/js/site.js                  scroll reveals + homepage ambient colour
