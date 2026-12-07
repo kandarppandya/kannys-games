@@ -9,7 +9,7 @@ Plain static HTML/CSS with one small vanilla JS file. No build step, no framewor
 ```
 index.html                         studio homepage
 games/index.html                   games catalogue
-games/kannys-game-room/index.html  Kanny's Game Room
+games/kannys-card-games/index.html Kanny's Card Games (formerly Kanny's Game Room)
 games/cosmic-escape/index.html     Cosmic Escape (coming soon)
 privacy/CosmicEscape.html          public privacy policy URL (do not move)
 privacy/KannysGameRoom.html        public privacy policy URL (do not move)
@@ -20,7 +20,7 @@ assets/img/                        web-optimised images (original art is kept lo
 sitemap.xml, robots.txt            SEO
 app-ads.txt                        AdMob (do not move)
 googlef…html                       Google Search Console verification (do not move)
-_redirects                         intentionally no rules (see comments inside)
+_redirects                         Cloudflare Pages redirects (old Game Room URL -> new page)
 ```
 
 Studio styling (`studio.css`) and each game's world (`game-room.css`, `cosmic-escape.css`) are kept separate on purpose.

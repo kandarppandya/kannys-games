@@ -29,7 +29,7 @@
 a.portal:hover, a.portal:focus-visible { transform: translateY(-8px); }
 a.portal:hover::before { opacity: .35; }
 .p-ce { --h: 84%; box-shadow: 0 0 0 1px rgba(100,204,224,.4), 0 24px 70px rgba(100,204,224,.18); }
-.p-ce .label em { color: #fc944c; }
+.p-ce .label em { color: #64cce0; }
 .p-gr { --h: 100%; box-shadow: 0 0 0 1px rgba(212,175,55,.5), 0 24px 70px rgba(30,91,58,.35); }
 .p-gr > img { object-position: 30% 50%; }
 .p-gr .label em { color: #5ad49a; }

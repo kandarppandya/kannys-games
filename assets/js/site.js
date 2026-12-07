@@ -1,6 +1,16 @@
 /* Kanny's Games: tiny enhancement script.
-   1) restrained scroll reveals, 2) homepage ambient colour that follows the game in view. */
+   1) Play menu dismissal, 2) restrained scroll reveals, 3) homepage ambient colour that follows the game in view. */
 (function () {
+  /* Play menu: close on outside click or Escape (it already works without this) */
+  var menus = document.querySelectorAll('details.play-menu');
+  document.addEventListener('click', function (e) {
+    menus.forEach(function (m) { if (m.open && !m.contains(e.target)) m.open = false; });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    menus.forEach(function (m) { if (m.open) { m.open = false; m.querySelector('summary').focus(); } });
+  });
+
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var els = document.querySelectorAll('.rv');
   if (!('IntersectionObserver' in window) || reduce) {
@@ -24,7 +34,7 @@
     });
   }, { threshold: 0.2 });
   els.forEach(function (el) { io.observe(el); });
-  document.querySelectorAll('a.card[data-amb]').forEach(function (c) {
+  document.querySelectorAll('.card[data-amb]').forEach(function (c) {
     c.addEventListener('mouseenter', function () { setAmb(c.getAttribute('data-amb')); });
     c.addEventListener('focus', function () { setAmb(c.getAttribute('data-amb')); });
   });

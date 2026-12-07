@@ -1,4 +1,6 @@
-# No rewrite rules on purpose.
-# The old catch-all ("/* /index.html 200") was removed: every page is now a real static file,
-# and unknown URLs fall through to the host's standard 404 (served from /404.html with a 404 status).
-# Existing public files (app-ads.txt, robots.txt, privacy/*, Search Console file) are served as-is.
+# Cloudflare Pages redirects.
+# There is deliberately no catch-all: unknown URLs fall through to the host's 404 (404.html).
+# Kanny's Game Room was renamed to Kanny's Card Games; keep the old product URL working.
+/games/kannys-game-room/ /games/kannys-card-games/ 301
+/games/kannys-game-room /games/kannys-card-games/ 301
+/games/kannys-game-room/index.html /games/kannys-card-games/ 301
