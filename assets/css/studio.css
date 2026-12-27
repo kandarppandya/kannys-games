@@ -200,6 +200,7 @@ h1, h2, h3, h4, p, figure, blockquote { margin: 0; }
 
 /* per-game card theming (cards appear on studio pages too) */
 [data-game="cosmic-escape"] { --g-bg: #05070f; --g-surface: #0e1522; --g-accent: #64cce0; --g-accent-2: #fc944c; --g-text: #eaf2fb; --g-glow: rgba(100,204,224,.32); --g-display: var(--f-ui); }
+[data-game="arrow-tango"] { --g-bg: #1d1a52; --g-surface: #282468; --g-accent: #ffcf48; --g-accent-2: #ff6b6b; --g-text: #fdf8ec; --g-glow: rgba(146,134,240,.38); --g-display: var(--f-ui); }
 [data-game="kannys-game-room"] { --g-bg: #0d2118; --g-surface: #132d1f; --g-accent: #d4af37; --g-text: #faf8f2; --g-glow: rgba(212,175,55,.35); --g-display: "Palatino Linotype", "Book Antiqua", Palatino, serif; }
 
 /* ════ legal prose ═══════════════════════════════════════════ */

@@ -1,0 +1,78 @@
+/* Arrow Tango: indigo board night, with the four arrow colours from the game.
+   Scoped to .at (data-game="arrow-tango"). Mirrors the Cosmic Escape page structure. */
+.at {
+  --at-yellow: #ffcf48;
+  --at-red: #ff6b6b;
+  --at-blue: #5aa9ff;
+  --at-line: rgba(170,160,255,.2);
+  background: #16133f;
+  color: #fdf8ec;
+  font-family: var(--f-ui);
+}
+.at .eyebrow { color: var(--at-yellow); }
+
+/* hero */
+.at-hero { min-height: min(72vh, 660px); display: grid; align-items: center; background: radial-gradient(70% 80% at 72% 30%, #6257c4, transparent 70%), linear-gradient(180deg, #443b9e, #16133f); }
+.at-hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem; align-items: center; padding-block: 3rem; }
+.at h1 { font: 800 clamp(3rem, 7.6vw, 6rem)/.92 var(--f-ui); letter-spacing: -.03em; text-transform: uppercase; }
+.at h1 small { display: block; font-size: clamp(1.1rem, 2vw, 1.5rem); font-weight: 600; letter-spacing: .5em; margin-bottom: .6rem; }
+.at h1 span { display: block; color: var(--at-yellow); }
+.at-tag { margin: 1.5rem 0 1.1rem; font: 600 .95rem var(--f-ui); letter-spacing: .3em; color: var(--at-yellow); text-transform: uppercase; }
+.at-hero .lede { color: #d6d2f5; margin-bottom: 1.8rem; }
+.at-icon { justify-self: center; width: min(100%, 400px); border-radius: 22%; box-shadow: 0 30px 80px rgba(0,0,0,.45); transform: rotate(4deg); }
+
+/* pitch strip */
+.pitch { border-block: 1px solid var(--at-line); }
+.pitch-in { display: grid; grid-template-columns: repeat(3, 1fr); }
+.pitch-in > div { padding: 2.4rem 1.6rem; border-right: 1px solid var(--at-line); }
+.pitch-in > div:first-child { padding-left: 0; }
+.pitch-in > div:last-child { border: 0; }
+.pitch h2 { font: 800 clamp(2rem, 4vw, 3rem)/1 var(--f-ui); text-transform: uppercase; margin-bottom: .6rem; letter-spacing: -.02em; }
+.pitch div:nth-child(1) h2 { color: var(--at-red); }
+.pitch div:nth-child(2) h2 { color: var(--at-blue); }
+.pitch div:nth-child(3) h2 { color: var(--at-yellow); }
+.pitch p { color: #bdb8e6; font-size: .98rem; }
+
+/* headings + stats */
+.at .h2 { font: 800 clamp(1.8rem, 3.6vw, 2.8rem)/1.05 var(--f-ui); text-transform: uppercase; letter-spacing: -.02em; }
+.at .h2 span { color: var(--at-yellow); }
+.at p.body { color: #bdb8e6; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2.5rem; }
+.tile { background: linear-gradient(180deg, #2c2772, #211d58); border: 1px solid var(--at-line); border-radius: var(--r-md); padding: 1.6rem; }
+.stats .tile { text-align: center; }
+.stats b { display: block; font: 800 clamp(2.4rem, 5vw, 3.8rem)/1 var(--f-ui); color: var(--at-yellow); letter-spacing: -.02em; }
+.stats span { font: 600 .85rem var(--f-ui); letter-spacing: .14em; text-transform: uppercase; color: #d6d2f5; }
+.tile h3 { font: 700 1.15rem var(--f-ui); margin-bottom: .4rem; }
+.tile p { color: #bdb8e6; font-size: .96rem; }
+
+/* screenshots */
+.shots-head { margin-bottom: 1rem; }
+.shots { display: flex; gap: 1.2rem; overflow-x: auto; padding: 1rem 1rem 2rem; scroll-snap-type: x mandatory; margin-inline: -1rem; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.shots::-webkit-scrollbar { display: none; }
+.shots img { flex: none; width: clamp(200px, 62vw, 270px); aspect-ratio: 540/1174; object-fit: cover; border-radius: 22px; scroll-snap-align: center; box-shadow: 0 0 0 1px var(--at-line), 0 20px 50px rgba(0,0,0,.5); }
+@media (min-width: 700px) {
+  .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; padding: 1rem 0 0; margin-inline: auto; max-width: 900px; }
+  .shots img { width: 100%; height: auto; }
+}
+
+/* key art */
+.world { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+.world img { border-radius: 16px; box-shadow: 0 0 0 1px var(--at-line), 0 30px 80px rgba(0,0,0,.5); width: 100%; }
+
+/* final call to action */
+.at-cta { text-align: center; border-top: 1px solid var(--at-line); background: radial-gradient(60% 80% at 50% 100%, rgba(146,134,240,.18), transparent 70%); }
+
+/* cross promo */
+.more { background: linear-gradient(180deg, #16133f, #07080a); }
+.more h2 { margin: .8rem 0 2rem; font: 600 var(--fs-h2)/1.1 var(--f-display); color: var(--paper-100); }
+.at .more .eyebrow { color: var(--gold-400); }
+.more-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; max-width: 800px; }
+
+@media (max-width: 900px) {
+  .at-hero { min-height: 0; }
+  .at-hero-grid, .world, .stats, .pitch-in { grid-template-columns: 1fr; }
+  .at-icon { width: min(52%, 280px); order: -1; }
+  .pitch-in > div, .pitch-in > div:first-child { border-right: 0; border-bottom: 1px solid var(--at-line); padding: 1.6rem 0; }
+  .pitch-in > div:last-child { border-bottom: 0; }
+}
+@media (max-width: 640px) { .more-grid { grid-template-columns: 1fr; } }
