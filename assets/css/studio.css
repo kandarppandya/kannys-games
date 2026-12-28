@@ -109,6 +109,8 @@ h1, h2, h3, h4, p, figure, blockquote { margin: 0; }
 }
 .pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
 .pill-soon { color: #fc944c; border-color: currentColor; background: rgba(252,148,76,.08); }
+.pill-soon { line-height: 1.5; }
+.pill-soon::before { flex: none; }
 .pill-live { color: #5ad49a; border-color: currentColor; background: rgba(90,212,154,.08); }
 .pill-next { color: var(--paper-300); border-color: var(--ink-600); }
 .tag { font: 600 .7rem/1.2 var(--f-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--paper-300); }
