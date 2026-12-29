@@ -11,6 +11,9 @@ index.html                         studio homepage
 games/index.html                   games catalogue
 games/kannys-card-games/index.html Kanny's Card Games (formerly Kanny's Game Room)
 games/cosmic-escape/index.html     Cosmic Escape (coming soon)
+games/pourspell/index.html         PourSpell (coming soon)
+privacy/PourSpell.html             public privacy policy URL (do not move)
+terms/PourSpell.html               public terms of service URL (do not move)
 privacy/CosmicEscape.html          public privacy policy URL (do not move)
 privacy/KannysCardGames.html       public privacy policy URL (do not move)
 terms/CosmicEscape.html            public terms of service URL (do not move)
