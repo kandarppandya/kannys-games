@@ -23,6 +23,9 @@
 .at-hero .lede { color: #d6d2f5; margin-bottom: 1.8rem; }
 .at-icon { justify-self: center; width: min(100%, 400px); border-radius: 22%; box-shadow: 0 30px 80px rgba(0,0,0,.45); transform: rotate(4deg); }
 
+.at .row { display: flex; gap: .9rem; align-items: center; flex-wrap: wrap; }
+.at-cta .badges { justify-content: center; }
+
 /* pitch strip */
 .pitch { border-block: 1px solid var(--at-line); }
 .pitch-in { display: grid; grid-template-columns: repeat(3, 1fr); }
