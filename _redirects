@@ -1,9 +1,9 @@
 # Cloudflare Pages redirects.
 # There is deliberately no catch-all: unknown URLs fall through to the host's 404 (404.html).
-# Kanny's Game Room was renamed to Kanny's Card Games; keep the old product URL working.
+# Keep the first product URL working.
 /games/kannys-game-room/ /games/kannys-card-games/ 301
 /games/kannys-game-room /games/kannys-card-games/ 301
 /games/kannys-game-room/index.html /games/kannys-card-games/ 301
-# The card games privacy policy was renamed.
+# Keep the first privacy policy URL working.
 /privacy/KannysGameRoom /privacy/KannysCardGames 301
 /privacy/KannysGameRoom.html /privacy/KannysCardGames 301
